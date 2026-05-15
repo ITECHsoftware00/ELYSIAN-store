@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | ELYSIAN Fragrances</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="page-transition"></div>
+
+    <header>
+        <div class="logo"><a href="index.html" style="text-decoration: none; color: inherit;">ELYSIAN</a></div>
+        <nav>
+            <ul>
+                <li><a href="story.html">Our Story</a></li>
+                <li><a href="collections.html">Fragrances</a></li>
+                <li><a href="index.html#curation">Curation</a></li>
+                <li><a href="collections.html">Boutiques</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <a href="collections.html" class="btn-primary">Shop Online</a>
+        </div>
+    </header>
+
+    <section class="section-title" style="padding-top: 8rem;">
+        <span class="product-category">Explore the Palette</span>
+        <h2>The Full Collection</h2>
+        <p>From ethereal florals to deep, grounding ambers. Discover your signature.</p>
+    </section>
+
+    <section class="product-grid">
+        <div class="product-card" data-id="velvet-noir" data-name="Velvet Noir" data-price="225" data-image="Elegant Perfume Bottle.png">
+            <a href="product.html" style="text-decoration: none; color: inherit;">
+                <img src="Elegant Perfume Bottle.png" alt="Velvet Noir">
+                <div class="product-info">
+                    <span class="product-category">Floral Spice</span>
+                    <h3>Velvet Noir</h3>
+                    <div class="price">$225.00</div>
+                </div>
+            </a>
+            <button class="btn-quick-add" style="margin: 0 1.5rem 1.5rem;">Quick Add</button>
+        </div>
+        <div class="product-card" data-id="aurelia-gold" data-name="Aurelia Gold" data-price="195" data-image="Elegant Perfume Bottle (1).png">
+            <img src="Elegant Perfume Bottle (1).png" alt="Aurelia Gold">
+            <div class="product-info">
+                <span class="product-category">Solar Citrus</span>
+                <h3>Aurelia Gold</h3>
+                <div class="price">$195.00</div>
+            </div>
+            <button class="btn-quick-add" style="margin: 0 1.5rem 1.5rem;">Quick Add</button>
+        </div>
+        <div class="product-card" data-id="midnight-mist" data-name="Midnight Mist" data-price="210" data-image="Elegant Perfume Bottle (2).png">
+            <img src="Elegant Perfume Bottle (2).png" alt="Midnight Mist">
+            <div class="product-info">
+                <span class="product-category">Ethereal Musk</span>
+                <h3>Midnight Mist</h3>
+                <div class="price">$210.00</div>
+            </div>
+            <button class="btn-quick-add" style="margin: 0 1.5rem 1.5rem;">Quick Add</button>
+        </div>
+        <div class="product-card" data-id="rose-mai" data-name="Rose de Mai" data-price="250" data-image="Luxurious Perfume with Roses.png">
+            <img src="Luxurious Perfume with Roses.png" alt="Rose de Mai">
+            <div class="product-info">
+                <span class="product-category">Pure Floral</span>
+                <h3>Rose de Mai</h3>
+                <div class="price">$250.00</div>
+            </div>
+            <button class="btn-quick-add" style="margin: 0 1.5rem 1.5rem;">Quick Add</button>
+        </div>
+        <div class="product-card" data-id="orangerie" data-name="L'Orangerie" data-price="180" data-image="Citrus Perfume Display.png">
+            <img src="Citrus Perfume Display.png" alt="Orangerie">
+            <div class="product-info">
+                <span class="product-category">Hesperidic</span>
+                <h3>L'Orangerie</h3>
+                <div class="price">$180.00</div>
+            </div>
+            <button class="btn-quick-add" style="margin: 0 1.5rem 1.5rem;">Quick Add</button>
+        </div>
+        <div class="product-card" data-id="garden-scene" data-name="Midnight Garden" data-price="235" data-image="Perfume and Flowers Scene.png">
+            <img src="Perfume and Flowers Scene.png" alt="Midnight Garden">
+            <div class="product-info">
+                <span class="product-category">Botanical</span>
+                <h3>Midnight Garden</h3>
+                <div class="price">$235.00</div>
+            </div>
+            <button class="btn-quick-add" style="margin: 0 1.5rem 1.5rem;">Quick Add</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h2 style="font-family: 'Playfair Display'; letter-spacing: 5px;">ELYSIAN</h2>
+                <p>The standard in luxury perfumery since 1924.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Overlay & Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Selection</h2>
+            <button class="cart-close" id="cart-close">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-subtotal"><span>Subtotal</span><span id="cart-subtotal-price">$0.00</span></div>
+            <button class="btn-primary" style="width: 100%; margin-top: 1rem;">Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

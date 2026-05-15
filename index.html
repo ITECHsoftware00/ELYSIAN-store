@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELYSIAN | The Art of Fragrance</title>
+    <meta name="description" content="Immerse yourself in the world of Elysian. Luxurious, classic, and timeless perfumes crafted for the extraordinary.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="page-transition"></div>
+
+    <header>
+        <div class="logo">ELYSIAN</div>
+        <nav>
+            <ul>
+                <li><a href="story.html">Our Story</a></li>
+                <li><a href="collections.html">Fragrances</a></li>
+                <li><a href="index.html#curation">Curation</a></li>
+                <li><a href="collections.html">Boutiques</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <a href="#" class="btn-primary">Shop Online</a>
+            <div class="menu-icon">
+                <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M5 15H25" stroke="black" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M5 8H25" stroke="black" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M5 22H25" stroke="black" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="product-category" style="color: var(--primary-red); opacity: 0.8;">Established 1924</span>
+            <h1>The Essence of <br>Modern <span style="font-style: italic; font-family: 'Playfair Display'">Heritage</span></h1>
+            <p>Elysian perfumes are a celebration of rare ingredients and master craftsmanship, designed to linger in memory long after the moment passes.</p>
+            <div style="display: flex; gap: 1rem;">
+                <a href="#fragrances" class="btn-primary">Discover Scents</a>
+                <a href="#" class="btn-outline" style="margin-top: 0;">Our Story</a>
+            </div>
+        </div>
+        <div class="hero-parallax-bg" style="background-image: url('Elegant Perfume Display (1).png')"></div>
+    </section>
+
+    <div class="section-title" id="fragrances">
+        <span class="product-category">The Collection</span>
+        <h2>Signature Fragrances</h2>
+        <p>Explore our most coveted olfactive creations.</p>
+    </div>
+
+    <section class="product-grid">
+        <div class="product-card" data-id="velvet-noir" data-name="Velvet Noir" data-price="225" data-image="Elegant Perfume Bottle.png">
+            <a href="product.html" style="text-decoration: none; color: inherit;">
+                <img src="Elegant Perfume Bottle.png" alt="Velvet Noir">
+                <div class="product-info">
+                    <span class="product-category">Floral Spice</span>
+                    <h3>Velvet Noir</h3>
+                    <p>Deep Damask rose intertwined with dark amber and mystical oud.</p>
+                    <div class="price">$225.00</div>
+                </div>
+            </a>
+            <button class="btn-quick-add" style="margin: 0 1.5rem 1.5rem;">Quick Add</button>
+        </div>
+        <div class="product-card" data-id="aurelia-gold" data-name="Aurelia Gold" data-price="195" data-image="Elegant Perfume Bottle (1).png">
+            <a href="product.html" style="text-decoration: none; color: inherit;">
+                <img src="Elegant Perfume Bottle (1).png" alt="Aurelia Gold">
+                <div class="product-info">
+                    <span class="product-category">Solar Citrus</span>
+                    <h3>Aurelia Gold</h3>
+                    <p>Radiant bergamot and neroli balanced with a warm sandalwood base.</p>
+                    <div class="price">$195.00</div>
+                </div>
+            </a>
+            <button class="btn-quick-add" style="margin: 0 1.5rem 1.5rem;">Quick Add</button>
+        </div>
+        <div class="product-card" data-id="mystic-wood" data-name="Mystic Wood" data-price="0" data-image="">
+            <div style="height: 400px; background: var(--neutral-sand); display: flex; align-items: center; justify-content: center; color: white; font-family: 'Playfair Display'; font-size: 2rem; font-style: italic;">
+                Elysian
+            </div>
+            <div class="product-info">
+                <span class="product-category">Coming Soon</span>
+                <h3>Mystic Wood</h3>
+                <p>A new journey into the heart of the ancient forest. Launching Fall 2026.</p>
+                <div class="price">Pre-order</div>
+                <button class="btn-quick-add" disabled style="opacity: 0.5; cursor: not-allowed;">Unavailable</button>
+            </div>
+        </div>
+        <div class="product-card" data-id="midnight-mist" data-name="Midnight Mist" data-price="210" data-image="Elegant Perfume Bottle (2).png">
+            <a href="product.html" style="text-decoration: none; color: inherit;">
+                <img src="Elegant Perfume Bottle (2).png" alt="Midnight Mist">
+                <div class="product-info">
+                    <span class="product-category">Ethereal Musk</span>
+                    <h3>Midnight Mist</h3>
+                    <p>Crisp night air, silver sage, and a haunting trail of white musk.</p>
+                    <div class="price">$210.00</div>
+                </div>
+            </a>
+            <button class="btn-quick-add" style="margin: 0 1.5rem 1.5rem;">Quick Add</button>
+        </div>
+    </section>
+
+    <section class="highlights" id="curation">
+        <div class="highlight-item">
+            <div class="highlight-bg" style="background-image: url('Citrus Perfume Display.png')"></div>
+            <div class="highlight-content">
+                <span class="product-category" style="color: var(--vibrant-gold)">Bespoke Experience</span>
+                <h3 style="color: var(--white); text-shadow: 0 2px 10px rgba(0,0,0,0.3)">The Private <br>Consultation</h3>
+                <p style="color: var(--white); opacity: 0.9; max-width: 400px;">Begin a sensory journey with our master perfumers to discover your unique scent signature.</p>
+                <a href="#" class="btn-primary" style="background-color: var(--vibrant-gold); color: var(--text-dark)">Reserve Session</a>
+            </div>
+        </div>
+        <div class="highlight-item">
+            <div class="highlight-bg" style="background-image: url('Luxurious Perfume with Roses.png'); opacity: 0.5"></div>
+            <div class="highlight-content">
+                <span class="product-category" style="color: var(--primary-red)">Limited Edition</span>
+                <h3>Rose de Provence</h3>
+                <p style="max-width: 400px;">Hand-harvested at dawn, our seasonal harvest perfume captures the absolute essence of the blooming valley.</p>
+                <a href="#" class="btn-outline">Shop Seasonal</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="services-row" style="display: flex; gap: 2rem; padding: 8rem 5%; background-color: var(--bg-light)">
+        <div class="service-box" style="flex: 1; text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: 1.5rem; color: var(--primary-red)">✧</div>
+            <h4 style="font-size: 1.1rem; letter-spacing: 2px; text-transform: uppercase;">Exquisite Gifting</h4>
+            <p style="font-size: 0.9rem; color: var(--text-muted); max-width: 250px; margin: 0 auto;">Our signature crimson boxes and hand-tied ribbons make every gift a celebration.</p>
+        </div>
+        <div class="service-box" style="flex: 1; text-align: center; border-left: 1px solid rgba(0,0,0,0.05); border-right: 1px solid rgba(0,0,0,0.05)">
+            <div style="font-size: 3rem; margin-bottom: 1.5rem; color: var(--teal)">❖</div>
+            <h4 style="font-size: 1.1rem; letter-spacing: 2px; text-transform: uppercase;">Atelier Delivery</h4>
+            <p style="font-size: 0.9rem; color: var(--text-muted); max-width: 250px; margin: 0 auto;">Complimentary boutique delivery on all orders, worldwide.</p>
+        </div>
+        <div class="service-box" style="flex: 1; text-align: center;">
+            <div style="font-size: 3rem; margin-bottom: 1.5rem; color: var(--deep-gold)">✦</div>
+            <h4 style="font-size: 1.1rem; letter-spacing: 2px; text-transform: uppercase;">Sampling Service</h4>
+            <p style="font-size: 0.9rem; color: var(--text-muted); max-width: 250px; margin: 0 auto;">Experience our palette at home. Redeem the cost against your full bottle.</p>
+        </div>
+    </section>
+
+    <section class="hero" style="height: 70vh; background-color: var(--text-dark); color: white;">
+        <div class="hero-parallax-bg" style="left: 0; right: auto; width: 60%; clip-path: polygon(0 0, 85% 0, 100% 100%, 0% 100%); opacity: 0.6; background-image: url('Perfume and Flowers Scene.png')"></div>
+        <div class="hero-content" style="margin-left: auto; text-align: right; padding-right: 5%;">
+            <span class="product-category" style="color: var(--vibrant-gold)">Join The Circle</span>
+            <h2 style="font-size: 3.5rem; color: white;">A World of <br><span style="font-style: italic">Elegance</span></h2>
+            <p style="color: #aaa;">Subscribe to receive exclusive access to private launches and artisanal insights.</p>
+            <div style="display: flex; gap: 1rem; justify-content: flex-end; margin-top: 2rem;">
+                <input type="email" placeholder="Your email address" style="background: transparent; border: 1px solid #444; padding: 1rem 2rem; color: white; border-radius: 50px; width: 300px;">
+                <button class="btn-primary" style="background-color: var(--white); color: var(--text-dark)">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h2 style="font-family: 'Playfair Display'; letter-spacing: 5px;">ELYSIAN</h2>
+                <p style="opacity: 0.6;">The standard in luxury perfumery since 1924. Every drop tells a story of heritage, passion, and the pursuit of perfection.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Fragrances</h4>
+                <ul>
+                    <li><a href="#">Signature Collection</a></li>
+                    <li><a href="#">The Atelier Series</a></li>
+                    <li><a href="#">Home Fragrance</a></li>
+                    <li><a href="#">Bath & Body</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Experience</h4>
+                <ul>
+                    <li><a href="#">Bespoke Scenting</a></li>
+                    <li><a href="#">Private Consultations</a></li>
+                    <li><a href="#">Corporate Gifting</a></li>
+                    <li><a href="#">Store Locator</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Client Care</h4>
+                <ul>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 3rem; display: flex; justify-content: space-between; font-size: 0.75rem; color: #555; letter-spacing: 1px;">
+            <p>&copy; 2026 ELYSIAN PARFUMS. ALL RIGHTS RESERVED.</p>
+            <div style="display: flex; gap: 2rem;">
+                <a href="#" style="color: inherit; text-decoration: none;">INSTAGRAM</a>
+                <a href="#" style="color: inherit; text-decoration: none;">PINTEREST</a>
+                <a href="#" style="color: inherit; text-decoration: none;">TWITTER</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Overlay & Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Atelier Selection</h2>
+            <button class="cart-close" id="cart-close">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Items injected here by JS -->
+            <div class="empty-cart-message">Your selection is currently empty.</div>
+        </div>
+        
+        <!-- Complimentary Samples Section -->
+        <div class="cart-samples" id="cart-samples" style="display: none;">
+            <h4>Select a Complimentary Sample</h4>
+            <p>Enhance your journey with a discovery vial.</p>
+            <div class="sample-options">
+                <div class="sample-item" data-id="sample-velvet" data-name="Velvet Noir (Sample)" data-image="Elegant Perfume Bottle.png">
+                    <img src="Elegant Perfume Bottle.png" alt="Sample 1">
+                    <div class="sample-info">
+                        <span>Velvet Noir</span>
+                        <button class="btn-add-sample">Add</button>
+                    </div>
+                </div>
+                <div class="sample-item" data-id="sample-aurelia" data-name="Aurelia Gold (Sample)" data-image="Elegant Perfume Bottle (1).png">
+                    <img src="Elegant Perfume Bottle (1).png" alt="Sample 2">
+                    <div class="sample-info">
+                        <span>Aurelia Gold</span>
+                        <button class="btn-add-sample">Add</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-subtotal">
+                <span>Subtotal</span>
+                <span id="cart-subtotal-price">$0.00</span>
+            </div>
+            <button class="btn-primary" style="width: 100%; text-align: center; margin-top: 1rem;">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

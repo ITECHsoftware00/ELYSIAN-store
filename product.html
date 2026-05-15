@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velvet Noir | ELYSIAN Fragrances</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .product-page-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 100vh;
+        }
+        .product-image-side {
+            background-color: var(--neutral-sand);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+        }
+        .product-image-side img {
+            max-width: 80%;
+            height: auto;
+            object-fit: contain;
+        }
+        .product-details-side {
+            padding: 10rem 10% 5rem;
+            background-color: var(--white);
+        }
+        .scent-notes {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin: 3rem 0;
+            padding: 2rem 0;
+            border-top: 1px solid rgba(0,0,0,0.05);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+        .note-item h4 {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+        }
+        .note-item p {
+            font-family: 'Playfair Display';
+            font-size: 1.2rem;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="page-transition"></div>
+
+    <header>
+        <div class="logo"><a href="index.html" style="text-decoration: none; color: inherit;">ELYSIAN</a></div>
+        <nav>
+            <ul>
+                <li><a href="story.html">Our Story</a></li>
+                <li><a href="collections.html">Fragrances</a></li>
+                <li><a href="index.html#curation">Curation</a></li>
+                <li><a href="collections.html">Boutiques</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <a href="collections.html" class="btn-primary">Shop Online</a>
+        </div>
+    </header>
+
+    <main class="product-page-grid" data-id="velvet-noir" data-name="Velvet Noir" data-price="225" data-image="Elegant Perfume Bottle.png">
+        <section class="product-image-side">
+            <img src="Elegant Perfume Bottle.png" alt="Velvet Noir Large">
+        </section>
+
+        <section class="product-details-side">
+            <span class="product-category">The Signature Series</span>
+            <h1 style="font-size: 4rem; margin-bottom: 1rem;">Velvet Noir</h1>
+            <p class="price" style="font-size: 1.8rem;">$225.00</p>
+            
+            <p style="font-size: 1.1rem; color: var(--text-muted); margin: 2rem 0; line-height: 1.8;">
+                Velvet Noir is an invitation to the unknown. A sophisticated blend of deep Damask rose intertwined with dark amber and mystical oud, it evokes the quiet intensity of a moonlit garden.
+            </p>
+
+            <button class="btn-primary btn-quick-add" style="width: 100%; padding: 1.2rem; font-size: 1rem;">Add to Selection</button>
+
+            <div class="scent-notes">
+                <div class="note-item">
+                    <h4>Top Notes</h4>
+                    <p>Pink Pepper, Saffron</p>
+                </div>
+                <div class="note-item">
+                    <h4>Heart Notes</h4>
+                    <p>Damask Rose, Midnight Jasmine</p>
+                </div>
+                <div class="note-item">
+                    <h4>Base Notes</h4>
+                    <p>Dark Amber, Oud, Vanilla</p>
+                </div>
+            </div>
+
+            <div class="product-ritual">
+                <h3 style="margin-bottom: 1rem;">The Ritual</h3>
+                <p style="color: var(--text-muted); font-size: 0.95rem;">Apply to pulse points—the wrists, neck, and behind the ears—allowing the warmth of the body to release the complex layers of the fragrance over time. For an intensified experience, layer with our Velvet Noir Body Oil.</p>
+            </div>
+
+            <div style="margin-top: 4rem;">
+                <h4 style="text-transform: uppercase; letter-spacing: 2px; font-size: 0.7rem; margin-bottom: 2rem;">You may also like</h4>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                    <a href="#" style="text-decoration: none; color: inherit;">
+                        <img src="Elegant Perfume Bottle (1).png" style="width: 100%; background: var(--bg-light); border-radius: 4px;">
+                        <h5 style="margin-top: 1rem;">Aurelia Gold</h5>
+                    </a>
+                    <a href="#" style="text-decoration: none; color: inherit;">
+                        <img src="Elegant Perfume Bottle (2).png" style="width: 100%; background: var(--bg-light); border-radius: 4px;">
+                        <h5 style="margin-top: 1rem;">Midnight Mist</h5>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Cart Overlay & Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Selection</h2>
+            <button class="cart-close" id="cart-close">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-subtotal"><span>Subtotal</span><span id="cart-subtotal-price">$0.00</span></div>
+            <button class="btn-primary" style="width: 100%; margin-top: 1rem;">Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

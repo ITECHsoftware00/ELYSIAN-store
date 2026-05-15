@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story | ELYSIAN Heritage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="page-transition"></div>
+
+    <header>
+        <div class="logo"><a href="index.html" style="text-decoration: none; color: inherit;">ELYSIAN</a></div>
+        <nav>
+            <ul>
+                <li><a href="story.html">Our Story</a></li>
+                <li><a href="collections.html">Fragrances</a></li>
+                <li><a href="index.html#curation">Curation</a></li>
+                <li><a href="collections.html">Boutiques</a></li>
+            </ul>
+        </nav>
+        <div class="nav-actions">
+            <a href="collections.html" class="btn-primary">Shop Online</a>
+        </div>
+    </header>
+
+    <section class="hero" style="height: 60vh;">
+        <div class="hero-content">
+            <span class="product-category">The Heritage</span>
+            <h1>A Century of <br><span style="font-style: italic">Olfactive Art</span></h1>
+            <p>From a small atelier in Grasse to the world's most prestigious boutiques, our journey is defined by the pursuit of the extraordinary.</p>
+        </div>
+        <div class="hero-parallax-bg" style="background-image: url('Perfume and Flowers Scene.png'); opacity: 0.7;"></div>
+    </section>
+
+    <section class="story-section" style="padding: 10rem 10%; display: flex; gap: 5rem; align-items: center;">
+        <div style="flex: 1;">
+            <span class="product-category">The Beginning</span>
+            <h2 style="font-size: 3rem; margin-bottom: 2rem;">The Grasse Tradition</h2>
+            <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 2rem;">Founded in 1924 by Elias Thorne, Elysian began as a dedication to the pure essences found in the hills of Provence. Elias believed that a perfume should not just be a scent, but a portal to a specific moment in time.</p>
+            <p style="font-size: 1.1rem; color: var(--text-muted);">Today, we continue to harvest our Jasmine and Rose de Mai by hand at the break of dawn, ensuring the soul of the flower is captured in every bottle.</p>
+        </div>
+        <div style="flex: 1;">
+            <img src="Luxurious Perfume with Roses.png" alt="Rose Harvest" style="width: 100%; border-radius: 10px; box-shadow: var(--shadow);">
+        </div>
+    </section>
+
+    <section class="story-section" style="padding: 10rem 10%; background-color: var(--text-dark); color: white; display: flex; flex-direction: row-reverse; gap: 5rem; align-items: center;">
+        <div style="flex: 1;">
+            <span class="product-category" style="color: var(--vibrant-gold)">The Craft</span>
+            <h2 style="font-size: 3rem; margin-bottom: 2rem; color: white;">The Art of the <br>Slow Scent</h2>
+            <p style="font-size: 1.1rem; opacity: 0.8; margin-bottom: 2rem;">Unlike modern industrial perfumery, an Elysian fragrance takes up to 18 months to mature. We allow our essences to macerate in French oak barrels, allowing the notes to marry and develop the complexity that defines our signature.</p>
+            <div style="display: flex; gap: 3rem; margin-top: 3rem;">
+                <div>
+                    <h3 style="font-size: 2.5rem; color: var(--vibrant-gold);">94</h3>
+                    <p style="font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase;">Unique Ingredients</p>
+                </div>
+                <div>
+                    <h3 style="font-size: 2.5rem; color: var(--vibrant-gold);">18</h3>
+                    <p style="font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase;">Months Maturation</p>
+                </div>
+                <div>
+                    <h3 style="font-size: 2.5rem; color: var(--vibrant-gold);">100%</h3>
+                    <p style="font-size: 0.8rem; letter-spacing: 1px; text-transform: uppercase;">Artisanal Soul</p>
+                </div>
+            </div>
+        </div>
+        <div style="flex: 1;">
+            <img src="Citrus Perfume Display.png" alt="Craftsmanship" style="width: 100%; border-radius: 10px; filter: grayscale(20%);">
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h2 style="font-family: 'Playfair Display'; letter-spacing: 5px;">ELYSIAN</h2>
+                <p style="opacity: 0.6;">The standard in luxury perfumery since 1924.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Fragrances</h4>
+                <ul>
+                    <li><a href="collections.html">Signature Collection</a></li>
+                    <li><a href="story.html">Our Heritage</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                </ul>
+            </div>
+        </div>
+        <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 3rem; display: flex; justify-content: space-between; font-size: 0.75rem; color: #555;">
+            <p>&copy; 2026 ELYSIAN PARFUMS.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Overlay & Drawer (Needed for persistence consistency) -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Selection</h2>
+            <button class="cart-close" id="cart-close">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-subtotal"><span>Subtotal</span><span id="cart-subtotal-price">$0.00</span></div>
+            <button class="btn-primary" style="width: 100%; margin-top: 1rem;">Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
